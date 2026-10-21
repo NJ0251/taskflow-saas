@@ -8,9 +8,8 @@ const sequelize = new Sequelize(
   {
     host: process.env.DB_HOST,
     dialect: 'mysql',
-    logging: false, // Change to console.log to see raw SQL queries in the terminal
+    logging: false, 
   }
 );
 
-// This exact export format is what prevents the "sequelize.define is not a function" error
 module.exports = sequelize;
