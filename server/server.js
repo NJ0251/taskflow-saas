@@ -4,6 +4,8 @@ const sequelize = require('./config/db');
 
 require('./models/Organization');
 require('./models/User');
+require('./models/Project');
+require('./models/Task');
 
 const PORT = process.env.PORT || 5000;
 
